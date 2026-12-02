@@ -1,0 +1,22 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.3.0 Chrome/140.0.7339.249 Electron/38.7.2 Safari/537.36" version="29.3.0">
+  <diagram name="Pagina-1" id="dbUtcbOaJtvdhEKYbNgF">
+    <mxGraphModel dx="2066" dy="1201" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="4681" pageHeight="3300" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Mnb3GRMvbMF_V37ax25n-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;labelBorderColor=none;fillColor=#1ba1e2;glass=0;fontColor=#ffffff;strokeColor=#006EAF;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" value="" vertex="1">
+          <mxGeometry height="340" width="240" x="40" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="Mnb3GRMvbMF_V37ax25n-5" parent="1" style="shape=actor;whiteSpace=wrap;html=1;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" value="" vertex="1">
+          <mxGeometry height="120" width="80" x="116" y="393" as="geometry" />
+        </mxCell>
+        <mxCell id="Mnb3GRMvbMF_V37ax25n-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;h2&gt;Operatore di sede&lt;/h2&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="50" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="Mnb3GRMvbMF_V37ax25n-8" parent="1" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeWidth=0;" value="&lt;ul&gt;&lt;li style=&quot;text-align: left;&quot;&gt;Pensione&lt;/li&gt;&lt;li&gt;Sede di destinazione&lt;/li&gt;&lt;li style=&quot;text-align: left;&quot;&gt;Conferma&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="110" width="220" x="50" y="580" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
